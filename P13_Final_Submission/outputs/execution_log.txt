@@ -1,0 +1,35 @@
+Raw rows: 19 | Clean rows: 16
+
+Locality statistics:
+            listings  avg_price_lakh  median_price_lakh  avg_price_per_sqft  std_price_lakh
+locality                                                                                  
+Baner             4          119.00              109.5             9027.30           35.02
+Hinjewadi         4           64.25               60.0             6699.64           20.03
+Pimpri            4           55.00               52.5             6203.95           16.96
+Wakad             4           77.00               77.5             8109.95           20.84
+
+Correlation:
+             price_lakh  area_sqft  bedrooms  age_years
+price_lakh        1.00       0.95      0.87      -0.78
+area_sqft         0.95       1.00      0.95      -0.81
+bedrooms          0.87       0.95      1.00      -0.74
+age_years        -0.78      -0.81     -0.74       1.00
+
+Parking comparison:
+          count   mean
+parking              
+No           6  50.67
+Yes         10  95.70
+
+Price brackets:
+ price_bracket
+Mid-range    9
+Budget       4
+Premium      3
+Name: count, dtype: int64
+
+Regex: {'bedrooms': 2, 'area_sqft': 950.0, 'locality': 'Wakad', 'price_lakh': 85.0}
+
+Regex: {'bedrooms': 3, 'area_sqft': 1450.0, 'locality': 'Baner', 'price_lakh': 120.0}
+
+Results saved to /mnt/data/P13_Final/outputs

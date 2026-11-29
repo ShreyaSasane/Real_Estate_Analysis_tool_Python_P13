@@ -1,0 +1,17 @@
+locality,area_sqft,bedrooms,age_years,price_lakh,parking,price_per_sqft,price_bracket
+Wakad,950.0,2,3.0,85,Yes,8947.368421052632,Mid-range
+Wakad,700.0,1,8.0,48,No,6857.142857142857,Budget
+Wakad,1250.0,3,2.0,105,Yes,8400.0,Premium
+Wakad,850.0,2,5.0,70,Yes,8235.29411764706,Mid-range
+Baner,1450.0,3,2.0,120,Yes,8275.862068965518,Premium
+Baner,1800.0,4,1.0,175,Yes,9722.222222222223,Premium
+Baner,900.0,2,7.0,82,No,9111.111111111111,Mid-range
+Baner,1100.0,2,5.0,99,Yes,9000.0,Mid-range
+Hinjewadi,650.0,1,6.0,42,No,6461.538461538462,Budget
+Hinjewadi,1000.0,2,3.0,68,Yes,6800.0,Mid-range
+Hinjewadi,1350.0,3,1.0,95,Yes,7037.037037037037,Mid-range
+Hinjewadi,800.0,2,9.0,52,No,6500.0,Mid-range
+Pimpri,600.0,1,12.0,35,No,5833.333333333333,Budget
+Pimpri,950.0,2,8.0,60,Yes,6315.789473684211,Mid-range
+Pimpri,1200.0,3,4.0,80,Yes,6666.666666666667,Mid-range
+Pimpri,750.0,2,10.0,45,No,6000.0,Budget

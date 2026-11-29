@@ -1,0 +1,1 @@
+Capture actual terminal and GUI execution on your laptop. Save as terminal_execution.png and gui_execution.png. Add both to slide 9.
